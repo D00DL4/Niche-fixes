@@ -11,6 +11,10 @@ notes from random bugs i ran into trying to get older/niche games working on win
 
 no cheats or cracks here, just troubleshooting notes.
 
+### Games
+
+- [Toribash](./toribash)
+
 ---
 
 <div align="center">
